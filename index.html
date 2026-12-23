@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Emberfall • Moonlit Pass</title>
+<meta name="description" content="Leap between ancient ruins, gather gold and weapons, and battle the guardians of Emberfall in this pixel-art platformer.">
+<meta name="theme-color" content="#080e21">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game" aria-label="Emberfall, a pixel art action platformer">
+<canvas id="world" aria-label="Defeat the enemies and reach the gate on the right. Move with A and D or the arrow keys, jump with Space, attack with J, dash with K and switch weapons with Q."></canvas>
+<div id="actions">
+<button id="audio" title="Mute sound (M)" aria-label="Mute sound"></button>
+<button id="screen" title="Full screen (F)" aria-label="Full screen"></button>
+<button id="pause" title="Pause (Esc)" aria-label="Pause"></button>
+</div>
+<div id="touch" aria-label="Touch controls">
+<div><button data-input="left" aria-label="Move left"></button><button data-input="right" aria-label="Move right"></button></div>
+<div><button data-input="swap" aria-label="Switch weapon"></button><button data-input="dash" aria-label="Dash"></button><button data-input="jump" aria-label="Jump"></button><button data-input="attack" aria-label="Attack"></button></div>
+</div>
+<div id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading" hidden>
+<section><div id="tag"></div><h1 id="heading"></h1><div id="info"></div><div id="options"></div></section>
+</div>
+<span id="announcement" role="status" aria-live="polite"></span>
+</main>
+<script src="art.js"></script>
+<script src="sprites.js"></script>
+<script src="game.js"></script>
+<script src="interface.js"></script>
+</body>
+</html>
